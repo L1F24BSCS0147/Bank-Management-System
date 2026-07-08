@@ -105,7 +105,7 @@ A console-based Bank Management System developed in C++ as a Programming Fundame
 
 **Muhammad Shavaiz Jamil**
 
-Programming Fundamentals Semester Project
+Introduction to Computing Semester Project
 
 ## License
 
